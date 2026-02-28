@@ -3,3 +3,5 @@ __pycache__/
 *.pyc
 app.log
 finance.db
+
+.DS_Store
